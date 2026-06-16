@@ -1,0 +1,21 @@
+@model CustomerManager.Models.Customer
+
+<h1>Usuń klienta</h1>
+
+<h3>Czy na pewno chcesz usunąć tego klienta?</h3>
+
+<div>
+    <strong>@Model.FirstName @Model.LastName</strong>
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit" class="btn btn-danger">
+        Usuń
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Anuluj
+    </a>
+</form>
